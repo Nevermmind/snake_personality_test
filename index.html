@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 蛇的性格测试</title>
+    <meta name="description" content=" discover your snake personality type! A fun and cute personality quiz based on MBTI.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Page -->
+        <div id="welcome-page" class="page active">
+            <div class="welcome-content">
+                <div class="snake-emoji">🐍✨</div>
+                <h1 class="title">蛇的性格测试</h1>
+                <p class="subtitle">发现你的蛇族灵魂！</p>
+                <p class="description">回答12个有趣的问题，揭开你的蛇类性格密码~</p>
+                <div class="feature-tags">
+                    <span class="tag">16种性格</span>
+                    <span class="tag">脑洞大开</span>
+                    <span class="tag">治愈系</span>
+                </div>
+                <button id="start-btn" class="btn btn-primary btn-large">
+                    开始测试 🎯
+                </button>
+            </div>
+        </div>
+
+        <!-- Quiz Page -->
+        <div id="quiz-page" class="page">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+            <div class="progress-text">
+                <span id="current-question">1</span> / <span id="total-questions">12</span>
+            </div>
+
+            <div class="question-card">
+                <div class="question-icon">🐍</div>
+                <h2 class="question-text" id="question-text"></h2>
+
+                <div class="options-container" id="options-container">
+                    <!-- Options will be dynamically inserted -->
+                </div>
+
+                <div class="nav-buttons">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>
+                        上一题
+                    </button>
+                    <button id="next-btn" class="btn btn-primary" disabled>
+                        下一题
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Page -->
+        <div id="result-page" class="page">
+            <div class="result-card">
+                <div class="result-icon" id="result-icon"></div>
+                <h1 class="result-title" id="result-title"></h1>
+                <div class="result-mbti" id="result-mbti"></div>
+
+                <div class="result-description">
+                    <p id="result-description"></p>
+                </div>
+
+                <div class="result-tags" id="result-tags">
+                    <!-- Tags will be dynamically inserted -->
+                </div>
+
+                <div class="result-actions">
+                    <button id="restart-btn" class="btn btn-primary">
+                        重新测试 🔄
+                    </button>
+                    <button id="share-btn" class="btn btn-secondary">
+                        分享结果 📤
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
